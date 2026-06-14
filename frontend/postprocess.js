@@ -110,7 +110,36 @@ try {
   } else {
     console.log("style-src 'self'; (No se detectaron bloques inline críticos)");
   }
-  console.log('======================================================\n');
+
+  // ========================================================
+  // LÓGICA D: Generación Automática de Archivos de Indexación (Robots y Sitemap)
+  // ========================================================
+  const robotsPath = path.join(distDir, 'robots.txt');
+  const sitemapPath = path.join(distDir, 'sitemap.xml');
+
+  const robotsContent = `User-agent: *
+Allow: /
+
+Sitemap: https://pwnedguard.mooo.com/sitemap.xml
+`;
+
+  const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pwnedguard.mooo.com/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
+`;
+
+  fs.writeFileSync(robotsPath, robotsContent, 'utf8');
+  console.log('✅ robots.txt generado en dist/.');
+
+  fs.writeFileSync(sitemapPath, sitemapContent, 'utf8');
+  console.log('✅ sitemap.xml generado en dist/.');
+
+    console.log('======================================================\n');
 
 } catch (error) {
   console.error('❌ Error procesando el HTML de producción:', error);
