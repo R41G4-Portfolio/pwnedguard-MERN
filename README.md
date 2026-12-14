@@ -4,8 +4,6 @@
 
 PwnedGuard es una aplicación web que permite a los usuarios verificar si sus contraseñas han sido filtradas en brechas de seguridad públicas, utilizando la API de **Have I Been Pwned (HIBP)**.
 
-El proyecto se desarrolla como parte del bootcamp de **TripleTen** para demostrar habilidades en el stack MERN (MongoDB, Express, React, Node.js), aplicando buenas prácticas de seguridad, arquitectura limpia y metodología BEM en el frontend.
-
 ---
 
 ## ✨ Funcionalidades principales
@@ -16,7 +14,7 @@ El proyecto se desarrolla como parte del bootcamp de **TripleTen** para demostra
 - **Sesión única por dispositivo**: Al iniciar sesión en otro dispositivo, el anterior se invalida automáticamente
 - **Protección de rutas** en React con redirecciones automáticas
 - **Validación en tiempo real** con Zod (frontend y backend)
-- **Interfaz responsive** con metodología BEM (sin librerías CSS externas)
+- **Interfaz responsive** con metodología BEM (sin bibliotecas CSS externas)
 - **Spinner de carga** para mejor experiencia de usuario
 - **Modal de confirmación** para acciones críticas (logout)
 
@@ -32,7 +30,7 @@ El proyecto se desarrolla como parte del bootcamp de **TripleTen** para demostra
 | React Router DOM | Navegación y rutas protegidas |
 | React Helmet Async | Manejo de metaetiquetas |
 | Zod | Validación de schemas |
-| CSS puro + BEM | Estilos sin librerías externas |
+| CSS puro + BEM | Estilos sin bibliotecas externas |
 
 ### Backend
 | Tecnología | Propósito |
@@ -170,19 +168,6 @@ Ejemplo de estructura de clases:
 | Zod con schemas compartidos | Misma validación en frontend y backend, consistencia garantizada |
 | BEM sin bibliotecas CSS | Código mantenible, sin dependencias externas |
 | CQS (Command-Query Separation) | Separa operaciones de lectura y escritura en el backend |
-
----
-
-## 📝 Estado del proyecto
-
-| Fase | Estado |
-| :--- | :--- |
-| ✅ Paso 1: Etiquetado JSX + API third-party | Completado |
-| ✅ Paso 2: Backend con autenticación | Completado |
-| ✅ Paso 3: Autorización con React | Completado |
-| ✅ Despliegue | https://pwnedguard.mooo.com/dashboard |
-
-Me espero a que esté aprobado para subirlo a servidor de GCP.
 
 ---
 
